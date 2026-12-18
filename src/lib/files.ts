@@ -5,8 +5,9 @@ import type { ZObject } from 'zapier-platform-core';
  *
  * Zapier hands a file field to the action as a proxy URL on zapier.com that ignores HTTP Range
  * requests. FFmpeg needs those to read MP4-family files whose index sits at the end, common in phone
- * and screen recordings, so such files would fail as shorter than six seconds. A copy in Zapier's
- * file storage supports Range requests and stays reachable while the job waits to start.
+ * and screen recordings. Without them the Jobs API can't measure such a file and fails it as too
+ * short. A copy in Zapier's file storage supports Range requests and stays reachable while the job
+ * waits to start.
  */
 export const fileToInputUrl = async (z: ZObject, file: string): Promise<string> => {
   // Check the status here: core's own check would show users a JSON dump with the signed URL.
