@@ -254,8 +254,12 @@ describe('Transcribe Audio: performResume', () => {
   });
 
   it.each([
-    'Expected at least 6 seconds; got 2.5 seconds',
+    'Expected at least 6 seconds; got 0 seconds',
     'Expected at most 86400 seconds; got at least 90000 seconds',
+    'Audio file is empty.',
+    'Audio file is empty: the transcription has no duration.',
+    'Audio contains no samples.',
+    'Failed to decode audio file.',
     'The input language ("xx") does not appear in the list of supported languages: af, am, ar',
     "'minimum_confidence' must be between 0.0 and 1.0.",
   ])('halts the Zap on a permanent failure: %s', async (error) => {
