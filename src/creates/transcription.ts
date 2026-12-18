@@ -24,6 +24,9 @@ import { LANGUAGES } from '../lib/languages';
 const PERMANENT_FAILURES = [
   /^Expected at least [\d.]+ seconds/,
   /^Expected at most [\d.]+ seconds/,
+  /^Audio file is empty/,
+  /^Audio contains no samples\.$/,
+  /^Failed to decode audio file\.$/,
   /does not appear in the list of supported languages/,
   /^'minimum_confidence' must be between/,
 ];

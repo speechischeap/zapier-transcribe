@@ -47,11 +47,13 @@ Test Audio on `https://cdn.speechischeap.com/`:
 
 | File | Use |
 | --- | --- |
-| `train-2s.mp3`, `train-5s.mp3` | Shorter than six seconds; the Zap should halt |
+| `empty.mp3` | Empty file (0 bytes); the Zap should halt |
+| `silence-2s.wav` | 2 seconds of silence; completes with no speech (short clip path) |
+| `train-2s.mp3` | 2 seconds of speech; completes without Speakers or Audio labels |
 | `shap-grok-25s.mp3` | 25 seconds of speech; the default smoke test |
 | `polyglot-cut.mp3` | Several languages |
 | `split2ch.mp3` | Two-channel audio for Split channels |
-| `silence.wav` | No speech |
+| `silence.wav` | 11.5 seconds of silence; no speech |
 | `podcast-sic-api-01.m4a` | About 20 minutes |
 | `starship8.mp3` | About one hour |
 

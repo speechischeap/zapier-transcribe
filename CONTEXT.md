@@ -22,7 +22,7 @@ _Avoid_: Job ID in user-facing copy
 A Transcription whose input URL Speech is Cheap redacts and whose Segments it deletes 12 hours after completion.
 
 **Permanent failure**:
-A failed Transcription that would fail again with the same input, such as Audio shorter than six seconds. The Zap halts instead of retrying.
+A failed Transcription that would fail again with the same input, such as empty Audio or Audio longer than 24 hours. The Zap halts instead of retrying.
 _Avoid_: Fatal error
 
 **Sample**:
